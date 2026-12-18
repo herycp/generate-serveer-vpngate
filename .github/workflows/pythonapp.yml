@@ -37,7 +37,7 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
           # Menambahkan file hasil output/udp
-          git add output/udp
+          git add output/udp.csv
           
           # Push hanya jika ada perubahan pada file output/udp
           if git diff --staged --quiet; then
