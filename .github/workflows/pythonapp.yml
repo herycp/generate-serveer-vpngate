@@ -37,9 +37,7 @@ jobs:
           # Pastikan pyquery dan requests selalu terpasang
           pip install pyquery requests lxml
 
-      - name: Verify pyquery installation
-        run: python -c "import pyquery; print('pyquery OK:', pyquery.__version__)"
-
+      
       - name: Run vpngate.py
         run: |
           # Menggunakan sudo -E dan mempertahankan PATH agar sudo tetap memakai Python dari setup-python
