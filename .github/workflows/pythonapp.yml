@@ -1,21 +1,3 @@
-name: Run vpngate.py every 3 hours
-
-on:
-  schedule:
-    # Berjalan setiap 3 jam (UTC)
-    - cron: '0 */3 * * *'
-  workflow_dispatch:  # Bisa dijalankan manual
-
-permissions:
-  contents: write  # Diperlukan jika script melakukan commit/push file hasil generate
-
-jobs:
-  run-vpngate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 170 # Sedikit di bawah 3 jam agar tidak bentrok dengan jadwal berikutnya
-
-    steps:
-      - name: Checkout repository
 name: Update VPNGate Output
 
 on:
@@ -65,4 +47,3 @@ jobs:
             git commit -m "chore: update output/udp [skip ci]"
             git push
           fi
-
