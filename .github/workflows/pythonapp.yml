@@ -3,7 +3,7 @@ name: Update VPNGate Output
 on:
   schedule:
     # Berjalan otomatis setiap 6 jam sekali (bisa disesuaikan)
-    - cron: '0 */6 * * *'
+    - cron: '30 * * * *'
   workflow_dispatch: # Agar bisa dijalankan manual dari tab Actions
 
 permissions:
