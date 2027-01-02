@@ -31,7 +31,7 @@
       "id": "alt2",
       "name": "proxy alternative",
       "type": "txt",
-      "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt"
+      "url": "1https://raw.githubusercontent.com/iplocate/free-proxy-list/refs/heads/main/all-proxies.txt"
     }
   ],
   "wg": [
@@ -48,6 +48,4 @@
       "url": "https://raw.githubusercontent.com/hos2500/wg-config-fetcher/refs/heads/main/configs/wireguard_configs.txt"
     }
   ]
-}
-
 }
