@@ -37,7 +37,7 @@
       "id": "alt2",
       "name": "proxy alternative 2",
       "type": "txt",
-      "url": "1https://raw.githubusercontent.com/iplocate/free-proxy-list/refs/heads/main/all-proxies.txt"
+      "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/refs/heads/main/all-proxies.txt"
     }
   ],
   "wg": [
